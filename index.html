@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Nara and Kyoto with Yuki</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <p class="site-title">Nara & Kyoto with Yuki</p>
+        <nav class="menu">
+          <ul>
+            <li>about me</li>
+            <li>How I work</li>
+            <li>What I offer</li>
+            <li>Memories</li>
+            <li>Get in touch</li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img
+          src="./images/hero-new.png"
+          alt="Yuki in front of Kofukuji-temple"
+        />
+
+        <div class="container">
+          <div class="hero-contents">
+            <h1>Good times await you!</h1>
+            <p>Explore Nara and Kyoto with a local guide</p>
+          </div>
+          <div class="hero-cta-btn-wrap">
+            <a href="#contact" class="contact-btn">Contact me</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="about">
+        <div class="container">
+          <img src="images/about-me.png" alt="portrait" />
+          <div class="text">
+            <p class="welcome">Dear guest, welcome!</p>
+            <p>
+              I'm Yuki Tanaka, and I became a nationally licensed tour guide
+              five years ago.
+            </p>
+            <p>
+              I love history and visiting temples and shrines. On my days off, I
+              enjoy exploring new places on my own and traveling abroad.
+            </p>
+            <p>
+              I have a deep affection for the region where I was born and
+              raised. Nara and Kyoto, both former capitals of Japan, offer
+              wonderful opportunities to discover Japanese history and culture.
+            </p>
+            <p>
+              My desire to share these fascinating places with visitors inspired
+              me to become a guide. Over the past five years, I've mainly guided
+              individual travelers and small groups.
+            </p>
+            <p>I look forward to welcoming you!</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="how-i-work">
+        <div class="container">
+          <div class="titles">
+            <h2>How I work</h2>
+            <p>Every encounter is special.</p>
+          </div>
+          <div class="work-text">
+            <p>
+              Every traveler is different. What are you curious about? What do
+              you hope to discover? Do you enjoy a leisurely stroll, or would
+              you rather explore as much as possible?
+            </p>
+            <p>
+              For me, guiding is about bringing places to life. I love sharing
+              the stories behind ancient temples, local traditions and everyday
+              customs, helping you discover how Japan's past continues to shape
+              life today.
+            </p>
+            <p>
+              While sharing my knowledge and passion, I respect your interests
+              and pace, making sure your journey is both enriching and
+              enjoyable.
+            </p>
+
+            <p>
+              My hope is that you'll return home with memories that will bring a
+              smile to your face for years to come.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="what-i-offer">
+        <div class="container">
+          <h2>What I Offer</h2>
+          <ul class="tours">
+            <li class="tour">
+              <img src="images/nara-half-day.jpg" alt="" />
+              <h3>Nara Half-Day Tour</h3>
+              <button type="button" class="details-btn" id="nara-half-btn">
+                View details
+              </button>
+            </li>
+
+            <li class="tour">
+              <img src="images/nara-full-day.jpg" alt="" />
+              <h3>Nara Full-Day Tour</h3>
+              <button type="button" class="details-btn">View details</button>
+            </li>
+
+            <li class="tour">
+              <img src="images/kyoto-full-day.jpg" alt="" />
+              <h3>Kyoto Full-Day Tour</h3>
+              <button type="button" class="details-btn">View details</button>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="memories">
+        <div class="container">
+          <h2>Memories</h2>
+          <div class="photos">
+            <img src="images/gallery-1.png" alt="" />
+            <img src="images/gallery-2.jpg" alt="" />
+            <img src="images/gallery-3.jpg" alt="" />
+            <img src="images/gallery-4.jpg" alt="" />
+            <img src="images/gallery-5.jpg" alt="" />
+            <img src="images/gallery-6.jpg" alt="" />
+            <img src="images/gallery-7.png" alt="" />
+            <img src="images/gallery-8.jpg" alt="" />
+          </div>
+        </div>
+      </section>
+
+      <section class="contact">
+        <h2>Get in Touch</h2>
+        <div class="contact-text">
+          <p>Planning a trip to Nara or Kyoto?</p>
+          <p>Feel free to contact me.</p>
+          <p>I will be in touch as soon as possible.</p>
+        </div>
+        <div class="contact-buttons">
+          <div class="email-btn-wrap">
+            <a href="#">Email me</a>
+          </div>
+
+          <div class="whatsup-btn-wrap">
+            <a href="#">WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© Nara & Kyoto with Yuki</p>
+      <p>
+        This is a fictional tour guide website created as a web design portfolio
+        project. AI-generated images are used for illustrative purposes.
+      </p>
+    </footer>
+
+    <!-- モーダル nara-half-day-tour -->
+    <dialog class="tour-modal" id="nara-half-modal">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <img src="images/nara-half-day.jpg" alt="" />
+      <h3>Nara Half-Day Tour</h3>
+
+      <p>Duration 4 hours</p>
+      <p>
+        Discover the highlights of Nara, from its historic temples to the
+        friendly deer roaming freely in Nara Park.
+      </p>
+
+      <h4>Suggested Itinerary</h4>
+
+      <ol>
+        <li>Kofukuji Temple</li>
+        <li>Nara Park</li>
+        <li>Todaiji Temple</li>
+      </ol>
+
+      <p>The itinerary can be customized to suit your interests and pace.</p>
+
+      <h4>Guide Fee</h4>
+      <p class="tour-price">From ¥20,000</p>
+      <p>Per group of up to 4 people.</p>
+      <p>Guide fees do not include transportation, admission fees or meals.</p>
+    </dialog>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
